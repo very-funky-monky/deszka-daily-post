@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 11. 27.",
+  "target_date": "2026. 11. 28.",
   "items": [
     {
-      "title": "“Igazán elementáris élményt akarok nyújtani az olvasóknak” – Interjú Stefan Ahnhemmel",
-      "author": "Flaisz János",
+      "title": "„Még mindig tud meglepetést okozni a színpad” – interjú Mahó Andreával",
+      "author": "Deszkavízió",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/igazan-elementaris-elmenyt-akarok-nyujtani-az-olvasoknak-interju-stefan-ahnhemmel/",
+      "url": "https://deszkavizio.hu/meg-mindig-tud-meglepetest-okozni-a-szinpad-interju-maho-andreaval/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Design karácsonyi vásárral és zenés, táncos programokkal várja az érdeklődőket a Fonó a hétvégén",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/design-karacsonyi-vasarral-es-zenes-tancos-programokkal-varja-az-erdeklodoket-a-fono-a-hetvegen/",
+      "title": "Ismét várja a családokat a Nemzeti Színház adventkor",
+      "author": "Malik Andrea",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/ismet-varja-a-csaladokat-a-nemzeti-szinhaz-adventkor/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Öt tajvani dokumentumfilm érkezik a Corvin Moziba a 10. Taiwan Dox keretében",
+      "title": "Hétvégi Filmklub: Kitao Sakurai – Street Fighter (2026)",
       "author": "Molnár Dóra",
       "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/ot-tajvani-dokumentumfilm-erkezik-a-corvin-moziba-a-10-taiwan-dox-kereteben/",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-kitao-sakurai-street-fighter-2026/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Ingyenes családi napot tart a Fővárosi Szabó Ervin Könyvtár",
+      "title": "Murányi Tünde 60 éves",
       "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/ingyenes-csaladi-napot-tart-a-fovarosi-szabo-ervin-konyvtar/",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/muranyi-tunde-60-eves/",
       "images": [
         {
           "kind": "cover",
@@ -78,26 +78,6 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Megjelent Barabás Lőrinc új lemeze",
-      "author": "Malik Andrea",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/megjelent-barabas-lorinc-uj-lemeze/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
         }
       ]
     }
