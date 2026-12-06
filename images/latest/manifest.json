@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 04.",
+  "target_date": "2026. 12. 05.",
   "items": [
     {
-      "title": "“Nem feltétlenül a műfaj érdekel, hanem az alkotócsapat” – Interjú Váradi Eszter Sárával",
-      "author": "Flaisz János",
+      "title": "Látástól vakulásig – Várj, míg sötét lesz a Tháliában",
+      "author": "Bánfi Benedek",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/nem-feltetlenul-a-mufaj-erdekel-hanem-az-alkotocsapat-interju-varadi-eszter-saraval/",
+      "url": "https://deszkavizio.hu/latastol-vakulasig-varj-mig-sotet-lesz-a-thaliaban/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (I. rész)",
+      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (II. rész)",
       "author": "Szabó Száva Anna",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-i-resz/",
+      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-ii-resz/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "47 dokumentumfilmmel érkezik a 13. BIDF",
+      "title": "Hétvégi filmklub – Adventi kiadás: szabad asszociációk alapján",
       "author": "Molnár Dóra",
       "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/47-dokumentumfilmmel-erkezik-a-13-bidf/",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-adventi-kiadas-szabad-asszociaciok-alapjan/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Új bemutatóra készül a Székesfehérvári Balett Színház",
-      "author": "Malik Andrea",
-      "rovat": "Tánc",
-      "url": "https://deszkavizio.hu/uj-bemutatora-keszul-a-szekesfehervari-balett-szinhaz/",
+      "title": "Egy nap, két történet – A mesekönyv, amely segít megérteni egymást",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/egy-nap-ket-tortenet-a-mesekonyv-amely-segit-megerteni-egymast/",
       "images": [
         {
           "kind": "cover",
@@ -82,10 +82,10 @@
       ]
     },
     {
-      "title": "Egy kis idő kéne már – premieren a letiltott_ legújabb dala",
+      "title": "Megjelent a BLUSTER legújabb dala a Limonádé",
       "author": "Bánfi Benedek",
       "rovat": "Zene",
-      "url": "https://deszkavizio.hu/egy-kis-ido-kene-mar-premieren-a-letiltott_-legujabb-dala/",
+      "url": "https://deszkavizio.hu/megjelent-a-bluster-legujabb-dala-a-limonade/",
       "images": [
         {
           "kind": "cover",
