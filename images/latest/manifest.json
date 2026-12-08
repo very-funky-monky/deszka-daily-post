@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 06.",
+  "target_date": "2026. 12. 07.",
   "items": [
     {
-      "title": "“Szeretem elkalauzolni az olvasóimat is a rendőrségi kordonok mögé” – Interjú Jørn Lier Horst norvég krimiíróval",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/szeretem-elkalauzolni-az-olvasoimat-is-a-rendorsegi-kordonok-moge-interju-jorn-lier-horst-norveg-krimiiroval/",
+      "title": "Nem mindig a sárga úton – Kritika a Wicked musicalről",
+      "author": "Ráth Orsolya",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/nem-mindig-a-sarga-uton-kritika-a-wicked-musicalrol/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (III. rész)",
-      "author": "Szabó Száva Anna",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-iii-resz/",
+      "title": "Két budapesti stadionkoncert után Pitbull a Szigeten is fellép",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/ket-budapesti-stadionkoncert-utan-pitbull-a-szigeten-is-fellep/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Megnyílt az Ex Novo a Szépművészeti Múzeumban",
-      "author": "Malik Andrea",
-      "rovat": "Képzőművészet",
-      "url": "https://deszkavizio.hu/megnyilt-az-ex-novo-a-szepmuveszeti-muzeumban/",
+      "title": "Megjöttek a friss, STAGE magyar zenei díj jelöltjei",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/megjottek-a-friss-stage-magyar-zenei-dij-jeloltjei/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Karácsonykor indul az új Harry Potter-sorozat",
+      "title": "Mundruczó Kornél filmje nyitja a Palm Springs-i filmfesztivált",
       "author": "Molnár Dóra",
       "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/karacsonykor-indul-az-uj-harry-potter-sorozat/",
+      "url": "https://deszkavizio.hu/mundruczo-kornel-filmje-nyitja-a-palm-springs-i-filmfesztivalt/",
       "images": [
         {
           "kind": "cover",
@@ -82,10 +82,10 @@
       ]
     },
     {
-      "title": "A Sziget után önállóan is visszatér a Bad Nerves",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/a-sziget-utan-onalloan-is-visszater-a-bad-nerves/",
+      "title": "Adventi programok a Víg Szalonban",
+      "author": "Malik Andrea",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/adventi-programok-a-vig-szalonban/",
       "images": [
         {
           "kind": "cover",
@@ -98,6 +98,26 @@
         {
           "kind": "p2",
           "filename": "4_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Pitti Katalin 75 éves",
+      "author": "Szabó Száva Anna",
+      "rovat": "Opera",
+      "url": "https://deszkavizio.hu/pitti-katalin-75-eves/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "5_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "5_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "5_p2.jpg"
         }
       ]
     }
