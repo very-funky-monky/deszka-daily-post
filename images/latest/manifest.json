@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 07.",
+  "target_date": "2026. 12. 08.",
   "items": [
     {
-      "title": "Nem mindig a sárga úton – Kritika a Wicked musicalről",
-      "author": "Ráth Orsolya",
+      "title": "„Ami az egyiket nem érdekli, abba a másik beleőrül” – interjú Klem Viktorral és Veress Györggyel",
+      "author": "Bánfi Benedek",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/nem-mindig-a-sarga-uton-kritika-a-wicked-musicalrol/",
+      "url": "https://deszkavizio.hu/ami-az-egyiket-nem-erdekli-abba-a-masik-beleorul-interju-klem-viktorral-es-veress-gyorggyel/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Két budapesti stadionkoncert után Pitbull a Szigeten is fellép",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/ket-budapesti-stadionkoncert-utan-pitbull-a-szigeten-is-fellep/",
+      "title": "Az elképzelhetetlen tragédia és ami utána jött – Elolvastuk Dr. Rátkai Tímea új true crime könyvét",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/az-elkepzelhetetlen-tragedia-es-ami-utana-jott-elolvastuk-dr-ratkai-timea-uj-true-crime-konyvet/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Megjöttek a friss, STAGE magyar zenei díj jelöltjei",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/megjottek-a-friss-stage-magyar-zenei-dij-jeloltjei/",
+      "title": "Emléktáblát avattak Balázsovits Lajos tiszteletére Nagykanizsán",
+      "author": "Malik Andrea",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/emlektablat-avattak-balazsovits-lajos-tiszteletere-nagykanizsan/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Mundruczó Kornél filmje nyitja a Palm Springs-i filmfesztivált",
-      "author": "Molnár Dóra",
-      "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/mundruczo-kornel-filmje-nyitja-a-palm-springs-i-filmfesztivalt/",
+      "title": "Beton.Hofi, Sisi, Co Lee – megjöttek a VéNégy első fellépői",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/beton-hofi-sisi-co-lee-megjottek-a-venegy-elso-fellepoi/",
       "images": [
         {
           "kind": "cover",
@@ -78,46 +78,6 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Adventi programok a Víg Szalonban",
-      "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/adventi-programok-a-vig-szalonban/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Pitti Katalin 75 éves",
-      "author": "Szabó Száva Anna",
-      "rovat": "Opera",
-      "url": "https://deszkavizio.hu/pitti-katalin-75-eves/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "5_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "5_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "5_p2.jpg"
         }
       ]
     }
