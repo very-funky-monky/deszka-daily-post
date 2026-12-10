@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 08.",
+  "target_date": "2026. 12. 09.",
   "items": [
     {
-      "title": "„Ami az egyiket nem érdekli, abba a másik beleőrül” – interjú Klem Viktorral és Veress Györggyel",
-      "author": "Bánfi Benedek",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/ami-az-egyiket-nem-erdekli-abba-a-masik-beleorul-interju-klem-viktorral-es-veress-gyorggyel/",
+      "title": "A hét könyve – Hidas Bence: A halál menedéke",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-hidas-bence-a-halal-menedeke/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Az elképzelhetetlen tragédia és ami utána jött – Elolvastuk Dr. Rátkai Tímea új true crime könyvét",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/az-elkepzelhetetlen-tragedia-es-ami-utana-jott-elolvastuk-dr-ratkai-timea-uj-true-crime-konyvet/",
+      "title": "Mexikóban forgatott videóval emlékszik a nyárra a Palo Canto",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/mexikoi-turne-videoval-emlekszik-a-nyarra-a-palo-canto/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Emléktáblát avattak Balázsovits Lajos tiszteletére Nagykanizsán",
-      "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/emlektablat-avattak-balazsovits-lajos-tiszteletere-nagykanizsan/",
+      "title": "Két csávó, aréna hangzás – jön a Royal Blood a Szigetre",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/ket-csavo-arena-hangzas-jon-a-royal-blood-a-szigetre/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Beton.Hofi, Sisi, Co Lee – megjöttek a VéNégy első fellépői",
+      "title": "Január 8-án újévköszöntő gálával várja a közönséget a Hagyományok Háza a Müpában",
       "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/beton-hofi-sisi-co-lee-megjottek-a-venegy-elso-fellepoi/",
+      "rovat": "Tánc",
+      "url": "https://deszkavizio.hu/januar-8-an-ujevkoszonto-galaval-varja-a-kozonseget-a-hagyomanyok-haza-a-mupaban/",
       "images": [
         {
           "kind": "cover",
@@ -78,6 +78,26 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Az elmúlt 20 év írásait olvashatjuk Szabó T. Anna új esszékötetében",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/az-elmult-20-ev-irasait-olvashatjuk-szabo-t-anna-uj-esszekoteteben/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "4_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "4_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "4_p2.jpg"
         }
       ]
     }
