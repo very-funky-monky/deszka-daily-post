@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 11.",
+  "target_date": "2026. 12. 12.",
   "items": [
     {
-      "title": "Tényleg ennyire nem trendi ma a meet cute? – kritika a Hogyan nem lettem szerelmes című előadásról",
-      "author": "Molnár Dóra",
+      "title": "Kié az édesebb? – kritika a Closerről",
+      "author": "Ráth Orsolya",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/tenyleg-ennyire-nem-trendi-ma-a-meet-cute-kritika-a-hogyan-nem-lettem-szerelmes-cimu-eloadasrol/",
+      "url": "https://deszkavizio.hu/kie-az-edesebb-kritika-a-closerrol/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Gerendai Károlyt és Kádár Tamást a kiválóság és szenvedély díjra jelölték a 16. European Festival Awardson",
+      "title": "A Győri Balett és a Széchenyi István Egyetem együttműködik a fenntartásában működő Tánc- és Képzőművészeti Általános Iskolával",
       "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/gerendai-karolyt-es-kadar-tamast-a-kivalosag-es-szenvedely-dijra-jeloltek-a-16-european-festival-awardson/",
+      "rovat": "Tánc",
+      "url": "https://deszkavizio.hu/a-gyori-balett-es-a-szechenyi-istvan-egyetem-egyuttmukodik-a-fenntartasaban-mukodo-tanc-es-kepzomuveszeti-altalanos-iskolaval/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Visszatérnek a Neurotic-dalok, Pajor Tamással, de nélküle – showműsor a Budapest Parkban",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/visszaternek-a-neurotic-dalok-pajor-tamassal-de-nelkule-showmusor-a-budapest-parkban/",
+      "title": "Hétvégi filmklub: Herendi Gábor – Karácsonyra megjövök (2026)",
+      "author": "Molnár Dóra",
+      "rovat": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-herendi-gabor-karacsonyra-megjovok-2026/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Újabb novellaszínházi előadás bemutatójára készül a 6SZÍN",
-      "author": "Flaisz János",
+      "title": "Elhunyt Pásztor Erzsi",
+      "author": "Malik Andrea",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/ujabb-novellaszinhazi-eloadas-bemutatojara-keszul-a-6szin/",
+      "url": "https://deszkavizio.hu/elhunyt-pasztor-erzsi/",
       "images": [
         {
           "kind": "cover",
@@ -78,6 +78,26 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Müller Péter Sziámi 75 éves",
+      "author": "Flaisz János",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/muller-peter-sziami-75-eves/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "4_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "4_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "4_p2.jpg"
         }
       ]
     }
