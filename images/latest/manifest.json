@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 13.",
+  "target_date": "2026. 12. 14.",
   "items": [
     {
-      "title": "“Egy művésznek, színésznek mindig jelen kell lennie” – Interjú Kiss Diána Magdolnával",
+      "title": "Holle anyó Egerben is megrázza dunyháját – Megnéztük a Harlekin Bábszínház új előadását",
       "author": "Flaisz János",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/egy-muvesznek-szinesznek-mindig-jelen-kell-lennie-interju-kiss-diana-magdolnaval/",
+      "url": "https://deszkavizio.hu/holle-anyo-egerben-is-megrazza-dunyhajat-megneztuk-a-harlekin-babszinhaz-uj-eloadasat/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Érkezik a Miss Saigon a Szegedi Szabadtérire",
-      "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/erkezik-a-miss-saigon-a-szegedi-szabadterire/",
+      "title": "Gyilkosság, kémjátszma és a kis szürke agysejtek – Az órák című regényről",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/gyilkossag-kemjatszma-es-a-kis-szurke-agysejtek-az-orak-cimu-regenyrol/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Poirot visszatér: tizenkét kortárs krimiszerző ír novellát a belga detektívről",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/poirot-visszater-tizenket-kortars-krimiszerzo-ir-novellat-a-belga-detektivrol/",
+      "title": "Zsigeri reakciókat vált ki a SUB.LAB.PRO és Mészáros Máté új előadása",
+      "author": "Bánfi Benedek",
+      "rovat": "Tánc",
+      "url": "https://deszkavizio.hu/zsigeri-reakciokat-valt-ki-a-sub-lab-pro-es-meszaros-mate-uj-eloadasa/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Idén Györfi Anna kapta a Balikó Tamás Nívódíjat",
-      "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/iden-gyorfi-anna-kapta-a-baliko-tamas-nivodijat/",
+      "title": "Szvetla Kjoszeva műfordító kapta a Balassi Műfordítói Nagydíjat",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/szvetla-kjoszeva-mufordito-kapta-a-balassi-muforditoi-nagydijat/",
       "images": [
         {
           "kind": "cover",
@@ -78,26 +78,6 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Cserhalmi György személyes történeteiről és színházi emlékeiről mesél a MOMkultban",
-      "author": "Flaisz János",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/cserhalmi-gyorgy-szemelyes-torteneteirol-es-szinhazi-emlekeirol-mesel-a-momkultban/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
         }
       ]
     }
