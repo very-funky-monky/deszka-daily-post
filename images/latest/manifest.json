@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 15.",
+  "target_date": "2026. 12. 16.",
   "items": [
     {
-      "title": "„A Wicked előkelő helyen állt a bakancslistámon” – Interjú Kentaurral",
-      "author": "Steindl Gabriella",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/a-wicked-elokelo-helyen-allt-a-bakancslistamon-interju-kentaurral/",
+      "title": "A hét könyve – Margaret Atwood: Életek könyve",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-margaret-atwood-eletek-konyve/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Papírszívek mögött – Elolvastuk Cecelia Ahern új regényét",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/papirszivek-mogott-elolvastuk-cecelia-ahern-uj-regenyet/",
+      "title": "José Carreras hamarosan Budapesten ad koncertet",
+      "author": "Malik Andrea",
+      "rovat": "Opera",
+      "url": "https://deszkavizio.hu/jose-carreras-hamarosan-budapesten-ad-koncertet/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Átadták az Aase-, a Domján Edit- és Prológ-díjat, illetve a Bálint Lajos-vándorgyűrűt",
-      "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/atadtak-az-aase-a-domjan-edit-es-prolog-dijat-illetve-a-balint-lajos-vandorgyurut/",
+      "title": "Mindenki Gyöngyhajú lányba szerelmes",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/mindenki-gyongyhaju-lanyba-szerelmes/",
       "images": [
         {
           "kind": "cover",
@@ -58,46 +58,6 @@
         {
           "kind": "p2",
           "filename": "2_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "100 gitáros 10000 fát ültet",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/100-gitaros-10000-fat-ultet/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "3_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "3_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Sztarenki Pál 65 éves",
-      "author": "Flaisz János",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/sztarenki-pal-65-eves/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
         }
       ]
     }
