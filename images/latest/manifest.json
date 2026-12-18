@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 16.",
+  "target_date": "2026. 12. 17.",
   "items": [
     {
-      "title": "A hét könyve – Margaret Atwood: Életek könyve",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/a-het-konyve-margaret-atwood-eletek-konyve/",
+      "title": "Tétre, helyre, befutóra – kritika az Anna Karenina musicalváltozatáról",
+      "author": "Ráth Orsolya",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/tetre-helyre-befutora-kritika-az-anna-karenina-musicalvaltozatarol/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "José Carreras hamarosan Budapesten ad koncertet",
-      "author": "Malik Andrea",
-      "rovat": "Opera",
-      "url": "https://deszkavizio.hu/jose-carreras-hamarosan-budapesten-ad-koncertet/",
+      "title": "Új bemutatóval és klasszikusokkal zárja a telet a Nemzeti Színház",
+      "author": "Flaisz János",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/uj-bemutatoval-es-klasszikusokkal-zarja-a-telet-a-nemzeti-szinhaz/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Mindenki Gyöngyhajú lányba szerelmes",
+      "title": "Három opera-klasszikus és egy gála jövőre a Margitszigeti Színházban",
       "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/mindenki-gyongyhaju-lanyba-szerelmes/",
+      "rovat": "Opera",
+      "url": "https://deszkavizio.hu/harom-opera-klasszikus-es-egy-gala-jovore-a-margitszigeti-szinhazban/",
       "images": [
         {
           "kind": "cover",
@@ -58,6 +58,26 @@
         {
           "kind": "p2",
           "filename": "2_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Szinetár Dóra 50 éves",
+      "author": "Flaisz János",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/szinetar-dora-50-eves/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "3_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "3_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "3_p2.jpg"
         }
       ]
     }
