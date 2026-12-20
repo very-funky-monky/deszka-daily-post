@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 18.",
+  "target_date": "2026. 12. 19.",
   "items": [
     {
-      "title": "Még egyszer a csúcsra – kritika a Solness építőmester című előadásról",
-      "author": "Ráth Orsolya",
+      "title": "Két programmal búcsúztatja az évet a Radnóti Színház",
+      "author": "Flaisz János",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/meg-egyszer-a-csucsra-kritika-a-solness-epitomester-cimu-eloadasrol/",
+      "url": "https://deszkavizio.hu/ket-programmal-bucsuztatja-az-evet-a-radnoti-szinhaz/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "„Ha már nincs játékkedve az embernek, abba kell hagyni” – interjú Varga Máriával",
-      "author": "Bánfi Benedek",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/ha-mar-nincs-jatekkedve-az-embernek-abba-kell-hagyni-interju-varga-mariaval/",
+      "title": "Hétvégi Filmklub: Denis Villeneuve – Dűne: Harmadik rész (2026)",
+      "author": "Molnár Dóra",
+      "rovat": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-denis-villeneuve-dune-harmadik-resz-2026/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "A gyilkosság véresen komoly dolog – kivéve, ha Richard Osman írja",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/a-gyilkossag-veresen-komoly-dolog-kiveve-ha-richard-osman-irja/",
+      "title": "Lugosi Béla életéből és legendájából inspirálódott a Gradient Kortárs Balett Debrecen új előadása",
+      "author": "Bánfi Benedek",
+      "rovat": "Tánc",
+      "url": "https://deszkavizio.hu/lugosi-bela-eletebol-es-legendajabol-inspiralodott-a-gradient-kortars-balett-debrecen-uj-eloadasa/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Megújul A diótörő Pécsett",
-      "author": "Malik Andrea",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/megujul-a-diotoro-pecsett/",
+      "title": "Novák Eszter rendezésében érkezik a Viktória a Szegedre",
+      "author": "Flaisz János",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/novak-eszter-rendezeseben-erkezik-a-viktoria-a-szegedre/",
       "images": [
         {
           "kind": "cover",
@@ -78,46 +78,6 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "A Magyar Banda és vendégei a Fonóban búcsúztatják az évet",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/a-magyar-banda-es-vendegei-a-fonoban-bucsuztatjak-az-evet/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Steven Spielberg 80 éves",
-      "author": "Molnár Dóra",
-      "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/steven-spielberg-80-eves/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "5_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "5_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "5_p2.jpg"
         }
       ]
     }
