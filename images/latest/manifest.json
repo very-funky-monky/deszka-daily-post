@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 19.",
+  "target_date": "2026. 12. 20.",
   "items": [
     {
-      "title": "Két programmal búcsúztatja az évet a Radnóti Színház",
+      "title": "„Az emberek nagyon hálásak, hogy náluk is megvalósulhat az a csoda, amit színháznak hívunk” – Interjú Derzsi Györggyel",
       "author": "Flaisz János",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/ket-programmal-bucsuztatja-az-evet-a-radnoti-szinhaz/",
+      "url": "https://deszkavizio.hu/az-emberek-nagyon-halasak-hogy-naluk-is-megvalosulhat-az-a-csoda-amit-szinhaznak-hivunk-interju-derzsi-gyorggyel/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Hétvégi Filmklub: Denis Villeneuve – Dűne: Harmadik rész (2026)",
-      "author": "Molnár Dóra",
-      "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/hetvegi-filmklub-denis-villeneuve-dune-harmadik-resz-2026/",
+      "title": "A hazafiság álarca mögött – Megjelent az új Kondor Vilmos-krimi",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/a-hazafisag-alarca-mogott-megjelent-az-uj-kondor-vilmos-krimi/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Lugosi Béla életéből és legendájából inspirálódott a Gradient Kortárs Balett Debrecen új előadása",
-      "author": "Bánfi Benedek",
-      "rovat": "Tánc",
-      "url": "https://deszkavizio.hu/lugosi-bela-eletebol-es-legendajabol-inspiralodott-a-gradient-kortars-balett-debrecen-uj-eloadasa/",
+      "title": "Filmként és könyvként is megújulva tért vissza Andersen meséje",
+      "author": "Flaisz János",
+      "rovat": "Mozgókép",
+      "url": "https://deszkavizio.hu/filmkent-es-konyvkent-is-megujulva-tert-vissza-andersen-meseje/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Novák Eszter rendezésében érkezik a Viktória a Szegedre",
-      "author": "Flaisz János",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/novak-eszter-rendezeseben-erkezik-a-viktoria-a-szegedre/",
+      "title": "A Dante Casino új előadása Taylor Swift albumából inspirálódik",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/a-dante-casino-uj-eloadasa-taylor-swift-albumabol-inspiralodik/",
       "images": [
         {
           "kind": "cover",
@@ -78,6 +78,26 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Ágoston Katalin 40 éves",
+      "author": "Flaisz János",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/agoston-katalin-40-eves/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "4_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "4_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "4_p2.jpg"
         }
       ]
     }
