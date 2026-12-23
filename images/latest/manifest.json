@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 21.",
+  "target_date": "2026. 12. 22.",
   "items": [
     {
-      "title": "Lehet-e árulni a boldoságot? – Az egri Harlekin Bábszínházban jártunk",
-      "author": "Flaisz János",
+      "title": "Volt egyszer egy Rock Színház – Szolnoki Tibor",
+      "author": "Ráth Orsolya",
       "rovat": "Színház",
-      "url": "https://deszkavizio.hu/lehet-e-arulni-a-boldosagot-az-egri-harlekin-babszinhazban-jartunk/",
+      "url": "https://deszkavizio.hu/volt-egyszer-egy-rock-szinhaz-szolnoki-tibor/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "A Kiscsillag folytatta a lemezét – itt A szürke rendes megfestése 2.",
+      "title": "Az Újvidéki Színház a Monty Python musicaljét mutatja be",
       "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/a-kiscsillag-folytatta-a-lemezet-itt-a-szurke-rendes-megfestese-2/",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/az-ujvideki-szinhaz-a-monty-python-musicaljet-mutatja-be/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Januárban indul a Thália Színház ifjúsági alkotóműhelye",
-      "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/januarban-indul-a-thalia-szinhaz-ifjusagi-alkotomuhelye/",
+      "title": "Lovasi koncertmaratont tart jövőre, majd egy évre elvonul",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/lovasi-koncertmaratont-tart-jovore-majd-egy-evre-elvonul/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Káosz az operaházban – Debrecenbe érkezik A hőstenor",
-      "author": "Flaisz János",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/kaosz-az-operahazban-debrecenbe-erkezik-a-hostenor/",
+      "title": "Magyar szakember közreműködésével jön létre új kortárstánc-központ Chemnitzben",
+      "author": "Bánfi Benedek",
+      "rovat": "Tánc",
+      "url": "https://deszkavizio.hu/magyar-szakember-kozremukodesevel-jon-letre-uj-kortarstanc-kozpont-chemnitzben/",
       "images": [
         {
           "kind": "cover",
@@ -82,10 +82,10 @@
       ]
     },
     {
-      "title": "Demjén Ferenc 80 éves",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/demjen-ferenc-80-eves/",
+      "title": "Megújul a debreceni MODEM Modern és Kortárs Művészeti Központ",
+      "author": "Malik Andrea",
+      "rovat": "Képzőművészet",
+      "url": "https://deszkavizio.hu/megujul-a-debreceni-modem-modern-es-kortars-muveszeti-kozpont/",
       "images": [
         {
           "kind": "cover",
