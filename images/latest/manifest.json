@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 22.",
+  "target_date": "2026. 12. 23.",
   "items": [
     {
-      "title": "Volt egyszer egy Rock Színház – Szolnoki Tibor",
-      "author": "Ráth Orsolya",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/volt-egyszer-egy-rock-szinhaz-szolnoki-tibor/",
+      "title": "A hét könyve – Steve Berry: A Sátán bibliája",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-steve-berry-a-satan-bibliaja/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Az Újvidéki Színház a Monty Python musicaljét mutatja be",
+      "title": "A karácsony nem egy érzelem – Léteznek egyáltalán jó karácsonyi dalok?",
       "author": "Bánfi Benedek",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/az-ujvideki-szinhaz-a-monty-python-musicaljet-mutatja-be/",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/a-karacsony-nem-egy-erzelem-leteznek-egyaltalan-jo-karacsonyi-dalok/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "Lovasi koncertmaratont tart jövőre, majd egy évre elvonul",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/lovasi-koncertmaratont-tart-jovore-majd-egy-evre-elvonul/",
+      "title": "900 gyermek tekinthette meg A diótörőt",
+      "author": "Flaisz János",
+      "rovat": "Opera",
+      "url": "https://deszkavizio.hu/900-gyermek-tekinthette-meg-a-diotorot/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Magyar szakember közreműködésével jön létre új kortárstánc-központ Chemnitzben",
-      "author": "Bánfi Benedek",
-      "rovat": "Tánc",
-      "url": "https://deszkavizio.hu/magyar-szakember-kozremukodesevel-jon-letre-uj-kortarstanc-kozpont-chemnitzben/",
+      "title": "Századik előadásához érkezik a SIX musical",
+      "author": "Flaisz János",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/szazadik-eloadasahoz-erkezik-a-six-musical/",
       "images": [
         {
           "kind": "cover",
@@ -78,26 +78,6 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Megújul a debreceni MODEM Modern és Kortárs Művészeti Központ",
-      "author": "Malik Andrea",
-      "rovat": "Képzőművészet",
-      "url": "https://deszkavizio.hu/megujul-a-debreceni-modem-modern-es-kortars-muveszeti-kozpont/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
         }
       ]
     }
