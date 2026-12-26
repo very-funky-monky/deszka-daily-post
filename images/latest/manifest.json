@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 24.",
+  "target_date": "2026. 12. 25.",
   "items": [
     {
-      "title": "Thuróczy Szabolcs 55 éves",
-      "author": "Bánfi Benedek",
-      "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/thuroczy-szabolcs-55-eves/",
+      "title": "„Nálunk is tud édes, sós és keserű lenni az élet” – interjú Balsai Mónival és Ujj Mészáros Károllyal",
+      "author": "Steindl Gabriella",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/nalunk-is-tud-edes-sos-es-keseru-lenni-az-elet-interju-balsai-monival-es-ujj-meszaros-karollyal/",
       "images": [
         {
           "kind": "cover",
@@ -18,6 +18,86 @@
         {
           "kind": "p2",
           "filename": "0_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (I. rész)",
+      "author": "Szabó Száva Anna",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-i-resz/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "1_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "1_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "1_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Teljes a Fishing on Orfű zenei programja",
+      "author": "Bánfi Benedek",
+      "rovat": "Zene",
+      "url": "https://deszkavizio.hu/teljes-a-fishing-on-orfu-zenei-programja/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "2_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "2_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "2_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Összegezte az évet a Magyar Könyvkiadók és Könyvterjesztők Egyesülése",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/osszegezte-az-evet-a-magyar-konyvkiadok-es-konyvterjesztok-egyesulese/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "3_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "3_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "3_p2.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Elindult a 10. Nagy Magyar Filmteszt Diákoknak",
+      "author": "Molnár Dóra",
+      "rovat": "Mozgókép",
+      "url": "https://deszkavizio.hu/elindult-a-10-nagy-magyar-filmteszt-diakoknak/",
+      "images": [
+        {
+          "kind": "cover",
+          "filename": "4_cover.jpg"
+        },
+        {
+          "kind": "p1",
+          "filename": "4_p1.jpg"
+        },
+        {
+          "kind": "p2",
+          "filename": "4_p2.jpg"
         }
       ]
     }
