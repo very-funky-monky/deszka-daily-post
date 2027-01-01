@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 30.",
+  "target_date": "2026. 12. 31.",
   "items": [
     {
-      "title": "A hét könyve – Gisèle Pelicot: Himnusz az élethez",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/a-het-konyve-gisele-pelicot-himnusz-az-elethez/",
+      "title": "A hónap legjobbja – december",
+      "author": "Deszkavízió",
+      "rovat": "Színház",
+      "url": "https://deszkavizio.hu/a-honap-legjobbja-december-6/",
       "images": [
         {
           "kind": "cover",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "title": "Ezek a magyar filmek érkeznek 2027 első hónapjaiban",
-      "author": "Molnár Dóra",
-      "rovat": "Mozgókép",
-      "url": "https://deszkavizio.hu/ezek-a-magyar-filmek-erkeznek-2027-elso-honapjaiban/",
+      "title": "Kortárs magyar és külföldi szerzők uralják a kölcsönzési toplistákat",
+      "author": "Flaisz János",
+      "rovat": "Könyv",
+      "url": "https://deszkavizio.hu/kortars-magyar-es-kulfoldi-szerzok-uraljak-a-kolcsonzesi-toplistakat/",
       "images": [
         {
           "kind": "cover",
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "title": "POPZAJLÁS Spotlight – 2026 legjobb albumai",
+      "title": "A Csík zenekarral köszönti az újévet a 60 éves salgótarjáni József Attila Művelődési Központ",
       "author": "Bánfi Benedek",
       "rovat": "Zene",
-      "url": "https://deszkavizio.hu/popzajlas-spotlight-2026-legjobb-albumai/",
+      "url": "https://deszkavizio.hu/a-csik-zenekarral-koszonti-az-ujevet-a-60-eves-salgotarjani-jozsef-attila-muvelodesi-kozpont/",
       "images": [
         {
           "kind": "cover",
@@ -62,10 +62,10 @@
       ]
     },
     {
-      "title": "Méhes László kapta idén a Ruttkai Éva-emlékgyűrűt",
+      "title": "Kerékpár- és sajtófotó-kiállítás a Móra Ferenc Múzeum 2027-es tervei között",
       "author": "Malik Andrea",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/mehes-laszlo-kapta-iden-a-ruttkai-eva-emlekgyurut/",
+      "rovat": "Képzőművészet",
+      "url": "https://deszkavizio.hu/kerekpar-es-sajtofoto-kiallitas-a-mora-ferenc-muzeum-2027-es-tervei-kozott/",
       "images": [
         {
           "kind": "cover",
@@ -78,26 +78,6 @@
         {
           "kind": "p2",
           "filename": "3_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Veszprémben lesz legközelebb szerelmes Shakespeare",
-      "author": "Flaisz János",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/veszpremben-lesz-legkozelebb-szerelmes-shakespeare/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "4_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "4_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "4_p2.jpg"
         }
       ]
     }
