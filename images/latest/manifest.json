@@ -1,11 +1,11 @@
 {
-  "target_date": "2026. 12. 31.",
+  "target_date": "2027. 01. 01.",
   "items": [
     {
-      "title": "A hónap legjobbja – december",
-      "author": "Deszkavízió",
-      "rovat": "Színház",
-      "url": "https://deszkavizio.hu/a-honap-legjobbja-december-6/",
+      "title": "Jövőre visszafogottabb kereslet várható a magyar műtárgypiacon",
+      "author": "Bánfi Benedek",
+      "rovat": "Képzőművészet",
+      "url": "https://deszkavizio.hu/jovore-visszafogottabb-kereslet-varhato-a-magyar-mutargypiacon/",
       "images": [
         {
           "kind": "cover",
@@ -18,66 +18,6 @@
         {
           "kind": "p2",
           "filename": "0_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Kortárs magyar és külföldi szerzők uralják a kölcsönzési toplistákat",
-      "author": "Flaisz János",
-      "rovat": "Könyv",
-      "url": "https://deszkavizio.hu/kortars-magyar-es-kulfoldi-szerzok-uraljak-a-kolcsonzesi-toplistakat/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "1_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "1_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "1_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "A Csík zenekarral köszönti az újévet a 60 éves salgótarjáni József Attila Művelődési Központ",
-      "author": "Bánfi Benedek",
-      "rovat": "Zene",
-      "url": "https://deszkavizio.hu/a-csik-zenekarral-koszonti-az-ujevet-a-60-eves-salgotarjani-jozsef-attila-muvelodesi-kozpont/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "2_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "2_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "2_p2.jpg"
-        }
-      ]
-    },
-    {
-      "title": "Kerékpár- és sajtófotó-kiállítás a Móra Ferenc Múzeum 2027-es tervei között",
-      "author": "Malik Andrea",
-      "rovat": "Képzőművészet",
-      "url": "https://deszkavizio.hu/kerekpar-es-sajtofoto-kiallitas-a-mora-ferenc-muzeum-2027-es-tervei-kozott/",
-      "images": [
-        {
-          "kind": "cover",
-          "filename": "3_cover.jpg"
-        },
-        {
-          "kind": "p1",
-          "filename": "3_p1.jpg"
-        },
-        {
-          "kind": "p2",
-          "filename": "3_p2.jpg"
         }
       ]
     }
